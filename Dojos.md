@@ -5,6 +5,7 @@
 * [Learn Enough](https://www.learnenough.com/)
 * [You Don't Know](https://github.com/getify/You-Dont-Know-JS)
 * [inventwithpython](https://inventwithpython.com/)
+* [Apprenticeship Patterns](https://www.oreilly.com/library/view/apprenticeship-patterns/9780596806842/cover.html)
 ***
 # Free Exercises
 * [exercism](https://exercism.io/)
