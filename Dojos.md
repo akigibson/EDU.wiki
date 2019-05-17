@@ -9,10 +9,10 @@
 * [exercism](https://exercism.io/)
 * [grasshopper](https://grasshopper.codes/)
 * [freeCodeCamp](https://www.freecodecamp.org/)
-* [ADI](https://adicu.com/resources/)
-* [codebar.io](https://codebar.io/)
 * [Unity](https://unity3d.com/learn/tutorials)
 * [Trailhead](https://trailhead.salesforce.com/en/home)
+* [ADI](https://adicu.com/resources/)
+* [codebar.io](https://codebar.io/)
 * [inventwithpython](https://inventwithpython.com/)
 * [42](https://github.com/jraleman/42.SiliconValley)
 ***
