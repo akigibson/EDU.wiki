@@ -16,11 +16,6 @@
 * [inventwithpython](https://inventwithpython.com/)
 * [42](https://github.com/jraleman/42.SiliconValley)
 ***
-
-
-
-
-***
 * [codecademy](https://www.codecademy.com/)
 * [enki.com](https://enki.com/enkiapp/)
 * [datacamp](https://www.datacamp.com/)
