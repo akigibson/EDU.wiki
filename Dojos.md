@@ -1,4 +1,5 @@
 * [Learn Enough](https://www.learnenough.com/)
+* [exercism](https://exercism.io/)
 * [ADI](https://adicu.com/resources/)
 * [42](https://github.com/jraleman/42.SiliconValley)
 * [MOOC.fi](https://mooc.fi/)
