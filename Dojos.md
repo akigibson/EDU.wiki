@@ -9,6 +9,7 @@
 ***
 # Free Exercises
 * [exercism](https://exercism.io/)
+* [codewars](https://www.codewars.com/)
 * [grasshopper](https://grasshopper.codes/)
 * [freeCodeCamp](https://www.freecodecamp.org/)
 * [Unity](https://unity3d.com/learn/tutorials)
