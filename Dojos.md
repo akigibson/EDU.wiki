@@ -4,6 +4,7 @@
 # Free Books
 * [Learn Enough](https://www.learnenough.com/)
 * [You Don't Know](https://github.com/getify/You-Dont-Know-JS)
+* [inventwithpython](https://inventwithpython.com/)
 ***
 # Free Exercises
 * [exercism](https://exercism.io/)
@@ -13,7 +14,6 @@
 * [Trailhead](https://trailhead.salesforce.com/en/home)
 * [ADI](https://adicu.com/resources/)
 * [codebar.io](https://codebar.io/)
-* [inventwithpython](https://inventwithpython.com/)
 * [42](https://github.com/jraleman/42.SiliconValley)
 ***
 # Free Courses
