@@ -18,7 +18,7 @@
 ***
 * [codecademy](https://www.codecademy.com/)
 * [enki.com](https://enki.com/enkiapp/)
-* [datacamp](https://www.datacamp.com/)
+* [datacamp](https::/www.datacamp.com/)
 
 
 
