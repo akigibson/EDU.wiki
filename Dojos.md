@@ -27,9 +27,11 @@
 * [codecademy](https://www.codecademy.com/)
 * [enki.com](https://enki.com/enkiapp/)
 * [datacamp](https://www.datacamp.com/)
+* [shortcutfoo](https://www.shortcutfoo.com/)
 ***
 # Pay
 * [pluralsight](https://www.pluralsight.com/)
-
-
+***
+# Games
+* [vim-adventures](https://vim-adventures.com/)
 
